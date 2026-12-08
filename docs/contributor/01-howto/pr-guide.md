@@ -1,4 +1,6 @@
-# Pull request guide
+---
+title: "Pull request guide"
+---
 
 🤩 Our community is so excited to collaborate with you!
 
@@ -10,13 +12,15 @@ When you open a PR, the description field will be auto-populated with a checklis
 helpful reminders — including where to ask for help.
 Please read them carefully!
 
-!!! info "We welcome contributions at every experience level"
+::: {.callout-note title="We welcome contributions at every experience level"}
 
-    If you're not comfortable writing tests, setting up a local dev environment, or
-    debugging CI failures — **we still want your contribution!** Please open your PR
-    anyway and ask for help in a comment. A maintainer or community member will do
-    their best to work with you. Bug fixes and features do need tests before they can
-    be merged, but you don't have to write them alone.
+If you're not comfortable writing tests, setting up a local dev environment, or
+debugging CI failures — **we still want your contribution!** Please open your PR
+anyway and ask for help in a comment. A maintainer or community member will do
+their best to work with you. Bug fixes and features do need tests before they can
+be merged, but you don't have to write them alone.
+
+:::
 
 
 ## Checklist
@@ -83,42 +87,48 @@ First, [fork this repository](https://github.com/earthaccess-dev/earthaccess/for
 From here, you might want to fix and issue or bug, or add a new feature. Jump to the
 relevant tab to proceed.
 
-!!! tip
+::: {.callout-tip}
 
-    The smaller the pull request, the easier it is to review and test, and the more likely it is to be successful. For more details, check out this [helpful YouTube video by the author of pre-commit](https://www.youtube.com/watch?v=Gu6XrmfwivI).
+The smaller the pull request, the easier it is to review and test, and the more likely it is to be successful. For more details, check out this [helpful YouTube video by the author of pre-commit](https://www.youtube.com/watch?v=Gu6XrmfwivI).
 
-    For large contributions, consider opening  [an Ideas GitHub Discussion](https://github.com/earthaccess-dev/earthaccess/discussions/new?category=ideas)
-    or coming to [a Collaboration Café](../../calendar.md) and describing your contribution so we can help guide and/or collaborate
-    on the work.
+For large contributions, consider opening  [an Ideas GitHub Discussion](https://github.com/earthaccess-dev/earthaccess/discussions/new?category=ideas)
+or coming to [a Collaboration Café](../../calendar.md) and describing your contribution so we can help guide and/or collaborate
+on the work.
 
-=== "Fixing an Issue or Bug"
+:::
 
-    - Create a [minimal reproducible example](https://en.wikipedia.org/wiki/Minimal_reproducible_example), a.k.a. a Minimal Complete Verifiable Example (MCVE),
-      a Minimal Working Example (MWE), an SSCCE (Short, Self Contained, Complete Example), or a "reprex",
-      and include it in [a GitHub issue](https://github.com/earthaccess-dev/earthaccess/issues) (recommended) or in your pull request.
-    - Create a branch to resolve your issue
-    - Update the relevant code to fix the issue
-    - If you're comfortable writing tests: create one or more new tests to demonstrate the bug, verify they fail before your fix, and pass after. It's fine to let PR CI/CD run the tests for you instead of running them locally.
-    - If you're **not** comfortable writing tests: that's OK! Open your PR anyway and note that you'd like help with tests. We'll work with you to get them added before merging.
-    - Lint and format your code with [pre-commit](development.md#usage-of-pre-commit) (or comment `pre-commit.ci autofix` on your PR to have it done automatically)
-    - Describe your changes in the `CHANGELOG.md`
+::: {.panel-tabset}
 
-=== "Contributing a New Feature"
+### Fixing an Issue or Bug
 
-    - We recommend you create [an Ideas GitHub Discussion](https://github.com/earthaccess-dev/earthaccess/discussions/new?category=ideas)
-      describing the feature's scope and its fit for this package with the team.
-    - Create a branch for your new feature in your fork
-    - Write the code to implement your new feature in a backwards compatible manner. If breaking changes are necessary, discuss your strategy with the team first.
-    - If you're comfortable writing tests: create at least one test that exercises your feature. It's fine to let PR CI/CD run the test suite for you instead of running it locally.
-    - If you're **not** comfortable writing tests: that's OK! Open your PR anyway and note that you'd like help with tests. We'll work with you to get them added before merging.
-    - Lint and format your code with [pre-commit](development.md#usage-of-pre-commit) (or comment `pre-commit.ci autofix` on your PR to have it done automatically)
-    - Describe your changes in the `CHANGELOG.md`
+- Create a [minimal reproducible example](https://en.wikipedia.org/wiki/Minimal_reproducible_example), a.k.a. a Minimal Complete Verifiable Example (MCVE),
+  a Minimal Working Example (MWE), an SSCCE (Short, Self Contained, Complete Example), or a "reprex",
+  and include it in [a GitHub issue](https://github.com/earthaccess-dev/earthaccess/issues) (recommended) or in your pull request.
+- Create a branch to resolve your issue
+- Update the relevant code to fix the issue
+- If you're comfortable writing tests: create one or more new tests to demonstrate the bug, verify they fail before your fix, and pass after. It's fine to let PR CI/CD run the tests for you instead of running them locally.
+- If you're **not** comfortable writing tests: that's OK! Open your PR anyway and note that you'd like help with tests. We'll work with you to get them added before merging.
+- Lint and format your code with [pre-commit](development.md#usage-of-pre-commit) (or comment `pre-commit.ci autofix` on your PR to have it done automatically)
+- Describe your changes in the `CHANGELOG.md`
 
-=== "Contributing to Documentation"
+### Contributing a New Feature
 
-    - Create a branch for your documentation changes in your fork
-    - Update the documentation [following our style guide](development.md#documentation)
-    - Preview the documentation [by rendering it locally](development.md#documentation). If you're not comfortable with this step, we'd rather you skip it and open a PR anyway! Our GitHub automations will generate a documentation preview. Please mark your PR as a draft until you've checked the preview and it looks OK. Don't hesitate to reach out for help!
+- We recommend you create [an Ideas GitHub Discussion](https://github.com/earthaccess-dev/earthaccess/discussions/new?category=ideas)
+  describing the feature's scope and its fit for this package with the team.
+- Create a branch for your new feature in your fork
+- Write the code to implement your new feature in a backwards compatible manner. If breaking changes are necessary, discuss your strategy with the team first.
+- If you're comfortable writing tests: create at least one test that exercises your feature. It's fine to let PR CI/CD run the test suite for you instead of running it locally.
+- If you're **not** comfortable writing tests: that's OK! Open your PR anyway and note that you'd like help with tests. We'll work with you to get them added before merging.
+- Lint and format your code with [pre-commit](development.md#usage-of-pre-commit) (or comment `pre-commit.ci autofix` on your PR to have it done automatically)
+- Describe your changes in the `CHANGELOG.md`
+
+### Contributing to Documentation
+
+- Create a branch for your documentation changes in your fork
+- Update the documentation [following our style guide](development.md#documentation)
+- Preview the documentation [by rendering it locally](development.md#documentation). If you're not comfortable with this step, we'd rather you skip it and open a PR anyway! Our GitHub automations will generate a documentation preview. Please mark your PR as a draft until you've checked the preview and it looks OK. Don't hesitate to reach out for help!
+
+:::
 
 Once you've completed these steps, you are ready to submit your pull request.
 The PR template will guide you through a checklist — see

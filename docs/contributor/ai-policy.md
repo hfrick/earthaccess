@@ -1,4 +1,6 @@
-# AI Policy
+---
+title: "AI Policy"
+---
 
 We have this policy so that AI tools make earthaccess more enjoyable to work on,
 not harder. Making a contribution/PR is also a learning opportunity and
@@ -50,7 +52,7 @@ review transparent.
 
 ## Engagement
 
-Our [code of conduct](code-of-conduct.md) guarantees you a respectful review whatever
+Our [code of conduct](../code-of-conduct.qmd) guarantees you a respectful review whatever
 you submit. Depth of engagement (mentoring, design discussion, patient iteration) is
 reciprocal, and we will politely decline it when a pull request's author doesn't
 respond to questions about their change. Failing CI, missing tests, and asking for help are never reasons

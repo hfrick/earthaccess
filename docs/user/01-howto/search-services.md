@@ -1,4 +1,6 @@
-# How to search for services using `earthaccess`
+---
+title: "How to search for services using `earthaccess`"
+---
 
 You can search for services associated with a dataset.  Services include a
 back-end processing workflow that transforms or processes the data in some way

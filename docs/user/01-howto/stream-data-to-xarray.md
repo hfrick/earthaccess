@@ -1,4 +1,6 @@
-# Stream data directly to xarray
+---
+title: "Stream data directly to xarray"
+---
 
 Once we have found data using `earthaccess.search_data` we can _stream_ data directly to the tool we are using to work with that data.  Here, we use the Python `xarray` package as an example.
 
@@ -6,10 +8,12 @@ _Streaming_ data means that we are reading data directly into memory rather than
 
 We use `earthaccess.open` to _stream_ data.  This creates a virtual file system that can be passed to `xarray`.
 
-!!! important
+::: {.callout-tip}
 
-    We will need to authenticate your NASA Earthdata Login account using
-    `earthaccess.login` to download data
+We will need to authenticate your NASA Earthdata Login account using
+`earthaccess.login` to download data
+
+:::
 
 ```python
 import xarray as xr

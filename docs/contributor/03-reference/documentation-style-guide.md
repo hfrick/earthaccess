@@ -1,4 +1,6 @@
-# Documentation Style Guide
+---
+title: "Documentation Style Guide"
+---
 
 This guide captures how we aspire to write documentation for earthaccess. The goal is to make contributing easier and to keep our docs consistent. When in doubt, follow the examples in our existing pages or let someone know you'd like some help.
 
@@ -46,8 +48,11 @@ Callouts (admonitions) draw attention to important information, but use them in 
 A callout is written as a `!!!` block:
 
 ```markdown
-!!! note
-    Information worth highlighting.
+::: {.callout-note}
+
+Information worth highlighting.
+
+:::
 ```
 
 - We prefer callouts over text emphasis (bold or italics). If you find yourself emphasizing text, consider whether a callout would serve better.

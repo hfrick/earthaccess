@@ -1,4 +1,6 @@
-# Our commitments to backwards compatibility
+---
+title: "Our commitments to backwards compatibility"
+---
 
 We care deeply about minimizing negative impacts of changes to earthaccess, but we also care deeply about making earthaccess the most valuable it can be to our users. These are sometimes in conflict, and this documentation helps us make decisions that balance these needs in a way that's best for our users.
 
@@ -15,7 +17,7 @@ We use [Semantic Versioning (SemVer)](https://semver.org/) to tell users what to
 
 ### Versioning
 
-We will follow SemVer. All version changes will consider [this to be the public API documentation](../../api/index.md) for the purposes of deciding whether a change is breaking or non-breaking.
+We will follow SemVer. All version changes will consider [this to be the public API documentation](../../reference/index.qmd) for the purposes of deciding whether a change is breaking or non-breaking.
 
 ### Release Communication
 

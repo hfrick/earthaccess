@@ -1,8 +1,10 @@
-# Search
+---
+title: "Search"
+---
 
 ## Overview
 
-Searching for NASA Earthdata is the core function is `earthaccess`.  NASA organizes Earthdata into [_collections_](../reference/glossary/nasa-glossary.md).  An example of a collection is the [MODIS/TERRA Global Daily Snow Cover](https://nsidc.org/data/mod10a1/versions/61).  You can think of a collection as a dataset.  Collections contain many data _granules_, each granule is a file.  For the MODIS snow cover data, each granule (or file) contains data for one day for a 10&deg; x 10&deg; area of the globe.
+Searching for NASA Earthdata is the core function is `earthaccess`.  NASA organizes Earthdata into [_collections_](../reference/nasa-glossary.md).  An example of a collection is the [MODIS/TERRA Global Daily Snow Cover](https://nsidc.org/data/mod10a1/versions/61).  You can think of a collection as a dataset.  Collections contain many data _granules_, each granule is a file.  For the MODIS snow cover data, each granule (or file) contains data for one day for a 10&deg; x 10&deg; area of the globe.
 
 Using `earthaccess`, you can search for datasets using [`search_datasets`](#search-for-datasets-using-search_datasets) or search for files (or granules) within a dataset using [`search_data`](#search-for-data-granules-using-search_data).  For example, you may want snow cover data or perhaps data for ocean color but not know a specific dataset that contains this data.  `search_datasets` allows you to search by keywords.  Or you may want data about canopy height in the Amazon rain forest for a given date but do not know what datasets are available for this region of time range.  `search_datasets` allows you to define a region of interest and a time range of interest to your search.  Alternatively, you might know you want to work with data from the MODIS snow cover dataset, in the example above, but want to find out which version of that data is available.
 
@@ -17,7 +19,7 @@ NASA also offers a number of services to subset and transform data.  These servi
 
 ### A basic search
 
-[`search_datasets`](../../api/index.md#earthaccess.api.search_datasets) allows you to search for NASA datasets using combinations of keywords.  As a simple example, we use the `keyword` keyword to search for all datasets matching `icesat-2`.
+[`search_datasets`](../../reference/index.qmd) allows you to search for NASA datasets using combinations of keywords.  As a simple example, we use the `keyword` keyword to search for all datasets matching `icesat-2`.
 
 ```python
 results = earthaccess.search_datasets(
@@ -34,13 +36,15 @@ print(len(result))
 82
 ```
 
-!!! note "Migrating NASA Earthdata to the Cloud"
+::: {.callout-note title="Migrating NASA Earthdata to the Cloud"}
 
-    NASA is in the process of migrating datasets from on-premises archives to the cloud.  By July 2026, all NASA data will be hosted in the cloud.  During migration, as datasets are moved, access to on-premises archives is being removed.  This may cause you to have counts of results different from counts here.
+NASA is in the process of migrating datasets from on-premises archives to the cloud.  By July 2026, all NASA data will be hosted in the cloud.  During migration, as datasets are moved, access to on-premises archives is being removed.  This may cause you to have counts of results different from counts here.
+
+:::
 
 ### Refine the search by adding more keywords
 
-The number of datasets returned can be refined by using additional keywords.  For a full list of keywords accepted by `search_datasets` see the [User Reference](../../api/index.md#earthaccess.api.search_datasets).  Here, we use `cloud_hosted` and `downloadable` to restrict datasets returned to only those that can be downloaded from the AWS-hosted NASA Earthdata Cloud.
+The number of datasets returned can be refined by using additional keywords.  For a full list of keywords accepted by `search_datasets` see the [User Reference](../../reference/index.qmd).  Here, we use `cloud_hosted` and `downloadable` to restrict datasets returned to only those that can be downloaded from the AWS-hosted NASA Earthdata Cloud.
 
 ```python
 results = earthaccess.search_datasets(
@@ -119,11 +123,13 @@ pprint(result[0].summary())
 
 The `summary` method returns the **short-name** for the dataset; the **concept-id**, a unique identifier for the dataset; the dataset **version**; the **file-type** of the files in the dataset; and a set of links to access the data files.
 
-!!!note "You need to login to use the **get-data** links"
+::: {.callout-note title="You need to login to use the **get-data** links"}
 
-    You can search for datasets and data without logging in to NASA's Earthdata Login but you must login before you download data.  `earthaccess` makes this easy with the `login` method.  See the [Authentication section](./authenticate.md) for more information.
+You can search for datasets and data without logging in to NASA's Earthdata Login but you must login before you download data.  `earthaccess` makes this easy with the `login` method.  See the [Authentication section](./authenticate.md) for more information.
 
-In addition to the `summary` method, there are methods to return the dataset [`concept_id`](../reference/glossary/nasa-glossary.md), `data_type`, `version`, the dataset `abstract`, the url for the dataset `landing_page`, urls for data links - `get_data`, information about the S3 bucket containing the data granules - `s3_bucket`, and a list of services available for the dataset `services`.
+:::
+
+In addition to the `summary` method, there are methods to return the dataset [`concept_id`](../reference/nasa-glossary.md), `data_type`, `version`, the dataset `abstract`, the url for the dataset `landing_page`, urls for data links - `get_data`, information about the S3 bucket containing the data granules - `s3_bucket`, and a list of services available for the dataset `services`.
 
 The `concept_id` is one way to search for granules in a dataset using `search_data`.
 
@@ -165,9 +171,11 @@ Because we requested only the first 10 results, we only get 10 results.
 
 Searches can be refined further by `orbit_number`, cloud cover fraction and day-night flag.
 
-!!!warning "Not all datasets have metadata to use these keywords"
+::: {.callout-warning title="Not all datasets have metadata to use these keywords"}
 
-    Not all datasets have the relevant metadata to allow all keywords to be used.  If the metadata relevant to a keyword is not included in the dataset metadata record, a search will return zero results.  One strategy is to start with a broard search, for example just `short_name` or `concept_id`, for a dataset but set the `count` argument to a small number, e.g. 10.  Then add keywords to see if you continue to get results.  If you continue to get 10 results with a new keyword, it is likely that the keyword is valid.
+Not all datasets have the relevant metadata to allow all keywords to be used.  If the metadata relevant to a keyword is not included in the dataset metadata record, a search will return zero results.  One strategy is to start with a broard search, for example just `short_name` or `concept_id`, for a dataset but set the `count` argument to a small number, e.g. 10.  Then add keywords to see if you continue to get results.  If you continue to get 10 results with a new keyword, it is likely that the keyword is valid.
+
+:::
 
 Orbit number is a way to track the number of passes a satellite platform has made.  You can think of it as a proxy for time since launch.
 
@@ -201,9 +209,11 @@ results = earthaccess.search_data(
 
 Filtering for only day-time granules is another useful filter.  This can be done with the `day_night_flag`.  `day_night_flag` accepts `day`, `night` and `unspecified`.
 
-!!!warning "Not all datasets use these flags"
+::: {.callout-warning title="Not all datasets use these flags"}
 
-    Some datasets have "both" as a value for the day-night metadata.  This is not a valid input for CMR and will raise an error.
+Some datasets have "both" as a value for the day-night metadata.  This is not a valid input for CMR and will raise an error.
+
+:::
 
 In this example, we search for daytime granules in the MODIS/Terra Global Daily Snow Cover dataset (MOD10A1).
 

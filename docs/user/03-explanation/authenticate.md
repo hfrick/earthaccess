@@ -1,4 +1,6 @@
-# Authentication
+---
+title: "Authentication"
+---
 
 You can use `earthaccess` to search for datasets and data without needing to log in.
 However, to access (download or stream) NASA Earth science data, whether from one of the NASA
@@ -35,10 +37,12 @@ Setting `earthaccess.login(strategy="interactive")` will force a manual login.
 
 ## Login using a `.netrc`
 
-!!! warning "Do not use this strategy on untrusted machines or with shared accounts"
+::: {.callout-warning title="Do not use this strategy on untrusted machines or with shared accounts"}
 
-    `earthaccess` does not currently support encrypted `.netrc` files.   This strategy of writing credentials in plain text to disk
-    should not be used on untrusted machines or shared user accounts.
+`earthaccess` does not currently support encrypted `.netrc` files.   This strategy of writing credentials in plain text to disk
+should not be used on untrusted machines or shared user accounts.
+
+:::
 
 ### Creating a `.netrc` file
 
@@ -54,84 +58,98 @@ You will then be prompted for your Earthdata Login username and password.  A `.n
 
 #### Manually creating a `.netrc` file for Earthdata Login Credentials
 
-=== "MacOS"
-    Type the following on your command line, replacing `<username>` and `<password>` with your
-    Earthdata Login credentials.
+::: {.panel-tabset}
 
-    ```
-    echo "machine urs.earthdata.nasa.gov login <username> password <password>" >> $HOME/.netrc
-    chmod 600 $HOME/.netrc
-    ```
+### MacOS
 
-=== "Linux"
-    Type the following on your command line, replacing `<username>` and `<password>` with your
-    Earthdata Login credentials.
+Type the following on your command line, replacing `<username>` and `<password>` with your
+Earthdata Login credentials.
 
-    ```
-    echo "machine urs.earthdata.nasa.gov login <username> password <password>" >> $HOME/.netrc
-    chmod 600 $HOME/.netrc
-    ```
+```
+echo "machine urs.earthdata.nasa.gov login <username> password <password>" >> $HOME/.netrc
+chmod 600 $HOME/.netrc
+```
 
-=== "Windows"
-    In a `CMD` session, create a `%HOME%` environment variable.  The following line
-    creates `%HOME%` from the path in `%USERPROFILE%`, which looks something like
-    `C:\Users\"username"`.
+### Linux
 
-    ```
-    setx HOME %USERPROFILE%
-    ```
+Type the following on your command line, replacing `<username>` and `<password>` with your
+Earthdata Login credentials.
 
-    You now need to create a `_netrc` file in `%HOME%`.
+```
+echo "machine urs.earthdata.nasa.gov login <username> password <password>" >> $HOME/.netrc
+chmod 600 $HOME/.netrc
+```
 
-    ```
-    echo "machine urs.earthdata.nasa.gov login <username> password <password>" >> %HOME%\_netrc
-    ```
+### Windows
+
+In a `CMD` session, create a `%HOME%` environment variable.  The following line
+creates `%HOME%` from the path in `%USERPROFILE%`, which looks something like
+`C:\Users\"username"`.
+
+```
+setx HOME %USERPROFILE%
+```
+
+You now need to create a `_netrc` file in `%HOME%`.
+
+```
+echo "machine urs.earthdata.nasa.gov login <username> password <password>" >> %HOME%\_netrc
+```
+
+:::
 
 ## Login using environment variables
 
 Alternatively, Earthdata Login credentials can be created as environment variables `EARTHDATA_USERNAME` and `EARTHDATA_PASSWORD`.
 
-=== "MacOS"
-    If you want to set the environment variables for the current shell session, type the following on the command line.
+::: {.panel-tabset}
 
-    ```
-    export EARTHDATA_USERNAME="username"
-    export EARTHDATA_PASSWORD="password"
-    ```
+### MacOS
 
-    If you want to set these environmental variables permanently, add these two lines to the appropriate configuration files for your operating system.
+If you want to set the environment variables for the current shell session, type the following on the command line.
 
-=== "Linux"
-    If you want to set the environment variables for the current shell session, type the following on the command line.
+```
+export EARTHDATA_USERNAME="username"
+export EARTHDATA_PASSWORD="password"
+```
 
-    ```
-    export EARTHDATA_USERNAME="username"
-    export EARTHDATA_PASSWORD="password"
-    ```
+If you want to set these environmental variables permanently, add these two lines to the appropriate configuration files for your operating system.
 
-    If you use `bash` and would like to set these environmental variables permanently, add these two lines to your `~/.profile` file:
+### Linux
 
-    ```
-    EARTHDATA_USERNAME="username"
-    EARTHDATA_PASSWORD="password"
-    ```
+If you want to set the environment variables for the current shell session, type the following on the command line.
 
-    For other shells, use the recommended method to persistently set these environment variables for whichever shell you use.
+```
+export EARTHDATA_USERNAME="username"
+export EARTHDATA_PASSWORD="password"
+```
 
-=== "Windows"
-    To set the environment variables for the current `CMD` session, type the following:
+If you use `bash` and would like to set these environmental variables permanently, add these two lines to your `~/.profile` file:
 
-    ```
-    setx EARTHDATA_USERNAME "username"
-    setx EARTHDATA_PASSWORD "password"
-    ```
+```
+EARTHDATA_USERNAME="username"
+EARTHDATA_PASSWORD="password"
+```
 
-    To set these environmental variables permanently:
+For other shells, use the recommended method to persistently set these environment variables for whichever shell you use.
 
-    1. Open the start menu.
-    2. Search for the "Advanced System Settings" control panel and click on it.
-    3. Click on the "Environment Variables" button toward the bottom of the screen.
-    4. Follow the prompts to add the variable to the user table.
+### Windows
+
+To set the environment variables for the current `CMD` session, type the following:
+
+```
+setx EARTHDATA_USERNAME "username"
+setx EARTHDATA_PASSWORD "password"
+```
+
+To set these environmental variables permanently:
+
+1. Open the start menu.
+2. Search for the "Advanced System Settings" control panel and click on it.
+3. Click on the "Environment Variables" button toward the bottom of the screen.
+4. Follow the prompts to add the variable to the user table.
+
+:::
 
 ## Accessing different endpoints
 

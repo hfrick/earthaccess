@@ -1,17 +1,21 @@
-# Contributor guide
+---
+title: "Contributor guide"
+---
 
 **Thank you for your interest in contributing to `earthaccess`! We're excited for your contribution,
 whether you're finding bugs, adding new features, fixing anything broken, or improving documentation.**
 
-!!! note "This documentation follows the Diátaxis framework:"
+::: {.callout-note title="This documentation follows the Diátaxis framework:"}
 
-    - **How-to guides** — shorter, goal-oriented instructions for specific tasks.
-    - **Explanation** — understanding-oriented discussions of concepts.
-    - **Reference** — information-oriented technical details.
+- **How-to guides** — shorter, goal-oriented instructions for specific tasks.
+- **Explanation** — understanding-oriented discussions of concepts.
+- **Reference** — information-oriented technical details.
 
-    Learn more about Diátaxis at <https://diataxis.fr/>.
+Learn more about Diátaxis at <https://diataxis.fr/>.
 
-**Before contributing, please read through our [code of conduct](./code-of-conduct.md) and [AI policy](./ai-policy.md) pages.**
+:::
+
+**Before contributing, please read through our [code of conduct](../code-of-conduct.qmd) and [AI policy](./ai-policy.md) pages.**
 
 New to contributing? You're welcome here! If you're not sure what to do, _don't worry_, just pick whichever option suits you best. The community will help you out!
 

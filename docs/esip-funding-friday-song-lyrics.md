@@ -1,4 +1,8 @@
-# FUNding Friday Song Lyrics for `earthaccess` Hackday
+---
+aliases:
+  - /growing/esip-funding-friday-song-lyrics.html
+title: "FUNding Friday Song Lyrics for `earthaccess` Hackday"
+---
 
 At the Earth Science Information Partners (ESIP) Summer Meeting, [FUNding Friday](https://wiki.esipfed.org/FUNding_Friday_Projects) is a way to pitch an idea and win $5K for an idea. Participants from the conference make posters the evening before at a social hour.
 
@@ -22,7 +26,7 @@ Showing the power of the social infrastructure and open community collaboration,
 - User testing: what does the poster say? "access". Ah, we need to redo "earth" so it reads "earthaccess"
 - Joe Kennedy and Julie Lowndes start writing lyrics. Steve Young (retired EPA) comes by, asks questions that establish what we'll use the funding for, timeline, and outcomes. Joe Kennedy is an excellent songwriter.
 
-![Developing song lyrics on butcher paper with literal cutting and pasting.](../images/lyrics_v01_review.jpg)
+![Developing song lyrics on butcher paper with literal cutting and pasting.](images/lyrics_v01_review.jpg)
 
 
 **July 25: The pitch**
@@ -53,4 +57,4 @@ We want a prototype in an afternoon in our plans
 We want a roadmap in an afternoon in our plans
 We want the whole world in our hands
 
-![Nicely hand printed lyrics used during the presentation.](../images/lyrics_v02_presented.jpg)
+![Nicely hand printed lyrics used during the presentation.](images/lyrics_v02_presented.jpg)

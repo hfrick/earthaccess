@@ -1,4 +1,6 @@
-# Development
+---
+title: "Development"
+---
 
 ## Getting the code
 
@@ -27,69 +29,75 @@ manage one yourself and use `pipx` to run tests and build docs with `nox`.
 * If you're using an IDE like VS Code or PyCharm, you'll likely want to set up an environment yourself with `venv` or `conda`/`mamba`.
 * If you're using a plain text editor and don't know how to or want to manage a virtual environment, you'll likely want to start with `pipx`.
 
-=== "`venv`"
+::: {.panel-tabset}
 
-    `venv` is a virtual environment manager that's built into Python.
+### `venv`
 
-    Create and activate the development environment with:
+`venv` is a virtual environment manager that's built into Python.
 
-    ```bash
-    python -m venv .venv
-    source .venv/bin/activate
-    ```
+Create and activate the development environment with:
 
-    Then install `earthaccess` into the environment in editable mode with the optional development dependencies:
+```bash
+python -m venv .venv
+source .venv/bin/activate
+```
 
-    ```bash
-    python -m pip install --editable . --group dev --group test --group docs
-    ```
+Then install `earthaccess` into the environment in editable mode with the optional development dependencies:
 
-=== "`conda`/`mamba`"
+```bash
+python -m pip install --editable . --group dev --group test --group docs
+```
 
-    `conda` and `mamba` are open-source package and environment managers that are language and platform agnostic.
-    `mamba` is a newer and faster re-implementation of `conda` -- you can use either `conda` or `mamba`
-    in the commands below.
+### `conda`/`mamba`
 
-    After you have followed [the `conda`/`mamba` installation instructions](https://docs.conda.io/projects/conda/en/latest/user-guide/install/index.html) (we recommend Miniforge), you can create and activate the development environment with:
+`conda` and `mamba` are open-source package and environment managers that are language and platform agnostic.
+`mamba` is a newer and faster re-implementation of `conda` -- you can use either `conda` or `mamba`
+in the commands below.
 
-    ```bash
-    mamba env update -f environment.yml
-    mamba activate earthaccess
-    ```
+After you have followed [the `conda`/`mamba` installation instructions](https://docs.conda.io/projects/conda/en/latest/user-guide/install/index.html) (we recommend Miniforge), you can create and activate the development environment with:
 
-    This will ensure the `earthaccess` environment exists and is up-to-date, and active it. The `earthaccess` package will
-    be installed into the environment in editable mode with the optional development dependencies.
+```bash
+mamba env update -f environment.yml
+mamba activate earthaccess
+```
 
-    ??? note "2024-09-23: Conda environment name changed from `earthaccess-dev` -> `earthaccess`"
+This will ensure the `earthaccess` environment exists and is up-to-date, and active it. The `earthaccess` package will
+be installed into the environment in editable mode with the optional development dependencies.
 
-        On Sept. 23, 2024, the name of the conda environment changed from `earthaccess-dev` to `earthacess` to align with
-        community best practices. If you have an `earthaccess-dev` environment, we recommend deleting it and creating a new one.
-        From the repository root, you can do that with these commands:
+::: {.callout-note title="2024-09-23: Conda environment name changed from `earthaccess-dev` -> `earthaccess`" collapse="true"}
 
-        ```bash
-        mamba env update -f environment.yml
-        mamba activate earthaccess
-        mamba env remove -n earthaccess-dev
-        ```
+On Sept. 23, 2024, the name of the conda environment changed from `earthaccess-dev` to `earthacess` to align with
+community best practices. If you have an `earthaccess-dev` environment, we recommend deleting it and creating a new one.
+From the repository root, you can do that with these commands:
 
-=== "`pipx`+`nox`"
+```bash
+mamba env update -f environment.yml
+mamba activate earthaccess
+mamba env remove -n earthaccess-dev
+```
 
-    `pipx` is a tool to help you install and run end-user applications written in Python and `nox` is Python application
-    that automates testing in multiple Python environments. By using `pipx` to install `nox` and using `nox` to run common development tasks, some users can avoid the need to set up and manage a full development environment.
-    Once you have [installed `pipx` following the official instructions](https://github.com/pypa/pipx?tab=readme-ov-file#install-pipx), you can either run `nox` without installing it via:
+:::
 
-    ```bash
-    pipx run nox [NOX_ARGS]
-    ```
+### `pipx`+`nox`
 
-    or install `nox` into an isolated environment and run it with:
+`pipx` is a tool to help you install and run end-user applications written in Python and `nox` is Python application
+that automates testing in multiple Python environments. By using `pipx` to install `nox` and using `nox` to run common development tasks, some users can avoid the need to set up and manage a full development environment.
+Once you have [installed `pipx` following the official instructions](https://github.com/pypa/pipx?tab=readme-ov-file#install-pipx), you can either run `nox` without installing it via:
 
-    ```bash
-    pipx install nox
-    nox [NOX_ARGS]
-    ```
+```bash
+pipx run nox [NOX_ARGS]
+```
 
-    `nox` handles everything for you, including setting up a temporary virtual environment for each task (e.g. running tests, building docs, etc.) you need to run.
+or install `nox` into an isolated environment and run it with:
+
+```bash
+pipx install nox
+nox [NOX_ARGS]
+```
+
+`nox` handles everything for you, including setting up a temporary virtual environment for each task (e.g. running tests, building docs, etc.) you need to run.
+
+:::
 
 Now that your development environment is set up, you can run the tests.
 
@@ -132,11 +140,13 @@ and pass options to the underlying session like:
 nox -s integration-tests -- [ARGS]
 ```
 
-!!! info "Important"
+::: {.callout-note title="Important"}
 
-    In order to run integration tests locally, you must set the environment variables `EARTHDATA_USERNAME` and
-    `EARTHDATA_PASSWORD` to the username and password of your [NASA Earthdata](https://urs.earthdata.nasa.gov/)
-    account, respectively (registration is free).
+In order to run integration tests locally, you must set the environment variables `EARTHDATA_USERNAME` and
+`EARTHDATA_PASSWORD` to the username and password of your [NASA Earthdata](https://urs.earthdata.nasa.gov/)
+account, respectively (registration is free).
+
+:::
 
 ### IDE setup
 
@@ -188,17 +198,19 @@ the unit tests is running `pytest test/unit -rxXs`.
 Since we're not doing any complicated configuration or setting complicated arguments to pytest, simply hitting the "play" button
 for a pytest in your IDE should work once you've configured it to use your development environment.
 
-!!! info "Important"
+::: {.callout-note title="Important"}
 
-    Currently, our integration tests are *flakey* and a small number of random failures are expected. When the integration
-    test suite runs, it may return a status code of 99 if the failure rate was less than an "acceptable" threshold. Since
-    any non-zero status code is considered an error, your console and/or IDE will consider this a failure by default.
-    `nox`, however, knows about this special status code and will report a success. To get pytest or your IDE to match
-    this behavior, you can modify the special status code to be zero with the `EARTHACCESS_ALLOWABLE_FAILURE_STATUS_CODE`
-    evnironment variable:
-    ```bash
-    export EARTHACCESS_ALLOWABLE_FAILURE_STATUS_CODE=0
-    ```
+Currently, our integration tests are *flakey* and a small number of random failures are expected. When the integration
+test suite runs, it may return a status code of 99 if the failure rate was less than an "acceptable" threshold. Since
+any non-zero status code is considered an error, your console and/or IDE will consider this a failure by default.
+`nox`, however, knows about this special status code and will report a success. To get pytest or your IDE to match
+this behavior, you can modify the special status code to be zero with the `EARTHACCESS_ALLOWABLE_FAILURE_STATUS_CODE`
+evnironment variable:
+```bash
+export EARTHACCESS_ALLOWABLE_FAILURE_STATUS_CODE=0
+```
+
+:::
 
 ## Managing Dependencies
 
@@ -239,11 +251,13 @@ version of the site, which can be quite slow. To speed up the build, you can pas
 nox -s serve-docs -- --dirty --no-strict
 ```
 
-!!! warning
+::: {.callout-warning}
 
-    Our mkdocs setup has a known limitation: the hot reloader won't auto-reload when changing docstrings.
-    To see updates, manually rebuild and re-serve docs. We're working to improve the developer experience and
-    appreciate your patience.
+Our mkdocs setup has a known limitation: the hot reloader won't auto-reload when changing docstrings.
+To see updates, manually rebuild and re-serve docs. We're working to improve the developer experience and
+appreciate your patience.
+
+:::
 
 ### Documentation Style
 

@@ -1,4 +1,6 @@
-# Status
+---
+title: "Status"
+---
 
 Earthaccess relies on the Common Metadata Repository (CMR) API and Earthdata Login (EDL) service to provide functionality. You can check the status of these NASA Earthdata services manually or programmatically.
 

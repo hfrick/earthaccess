@@ -1,4 +1,6 @@
-# Community calendar
+---
+title: "Community calendar"
+---
 
 See the calendar below for what we currently have going on, and feel free to pop in!
 

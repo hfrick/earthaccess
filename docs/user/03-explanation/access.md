@@ -1,12 +1,16 @@
-# Access
+---
+title: "Access"
+---
 
 ## Overview
 
 The are two **access** methods available in `earthaccess`.  The first method is `download`, which downloads a file or files to a local computer, a laptop, workstation or the storage space for a high-performace-computer (HPC).  The second method is `open`, which streams data directly into memory.  Streaming data is analogous to streaming a TV show or film.  This approach can be used whethor you are accessing data from a local machine or accessing data from a cloud-hosted Jupyter Hub or other cloud computing environment but is most useful when you are working in the cloud.
 
-!!!note "You must login to download or stream data"
+::: {.callout-note title="You must login to download or stream data"}
 
-    You need to authenticate using `earthaccess.login` to download or stream data.  See the [Access](./access.md) section of the User Guide for more information.
+You need to authenticate using `earthaccess.login` to download or stream data.  See the [Access](./access.md) section of the User Guide for more information.
+
+:::
 
 ## Downloading data
 

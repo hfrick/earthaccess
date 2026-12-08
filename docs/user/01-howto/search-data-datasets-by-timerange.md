@@ -1,4 +1,6 @@
-# Search for datasets or data using a time range
+---
+title: "Search for datasets or data using a time range"
+---
 
 When searching for data, we can define a temporal (time) range using date strings formatted YYYY-MM-DD.
 

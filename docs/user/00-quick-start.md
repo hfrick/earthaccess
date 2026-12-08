@@ -1,4 +1,6 @@
-# Quick Start
+---
+title: "Quick Start"
+---
 
 ## **Installing earthaccess**
 
@@ -93,11 +95,13 @@ Once you have found the files you want, you can download them to your local mach
 files = earthaccess.download(results, "./local_folder")
 ```
 
-!!! note
+::: {.callout-note}
 
-    This will download the data to a directory named `local_folder` in your current
-    working directory (the directory from which you are running this code, also known as
-    `.`).  If that directory doesn't exist, it will be created automatically.
+This will download the data to a directory named `local_folder` in your current
+working directory (the directory from which you are running this code, also known as
+`.`).  If that directory doesn't exist, it will be created automatically.
+
+:::
 
 Downloads use HTTPS by default. If you are running in the AWS `us-west-2` region, you can
 use `access="s3"` for direct S3 access: `earthaccess.download(results, "./local_folder", access="s3")`.
@@ -105,7 +109,7 @@ If you previously relied on earthaccess automatically choosing S3 in us-west-2 (
 example, on a cloud JupyterHub), add `access="s3"` to keep that behavior.
 
 Data can also be opened in-memory with `earthaccess.open()`. See [our API
-docs](../api/index.md) for more.
+docs](../reference/index.qmd) for more.
 
 
 We value your feedback! We want to hear all about your experience using earthaccess. Even if you're not noticing any issues or bugs, we want to know... what annoys you? What feels great? We'd love if you would share an experience [report](https://github.com/earthaccess-dev/earthaccess/issues/new/choose) with us!

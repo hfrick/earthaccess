@@ -1,4 +1,6 @@
-# Supported by
+---
+title: "Supported by"
+---
 
 `earthaccess` is made possible by the support of these organizations:
 

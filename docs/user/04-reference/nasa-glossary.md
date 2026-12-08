@@ -1,4 +1,8 @@
-# NASA EARTHDATA GLOSSARY
+---
+aliases:
+  - /user/reference/glossary/nasa-glossary.html
+title: "NASA EARTHDATA GLOSSARY"
+---
 
 Many of the terms used by NASA Earth Observing System Data and Information System (EOSDIS)
 are defined in their Earth Observation Data Basics Glossary.

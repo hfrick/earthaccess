@@ -1,4 +1,8 @@
-# CLOUD COMPUTING TERMINOLOGY
+---
+aliases:
+  - /user/reference/glossary/cloud-glossary.html
+title: "CLOUD COMPUTING TERMINOLOGY"
+---
 
 This guide demystifies key cloud computing terms you'll need to know when working with NASA Earthdata, empowering you to harness the full potential of cloud-based Earth science workflows.
 

@@ -1,4 +1,6 @@
-# [#929](https://github.com/earthaccess-dev/earthaccess/issues/929) Move or fork to independent organization
+---
+title: "[#929](https://github.com/earthaccess-dev/earthaccess/issues/929) Move or fork to independent organization"
+---
 
 - Status: Accepted  <!-- optional -->
 - Deciders: @jhkennedy, @chuckwondo, @mfisher87, @Sherwin-14, @asteiker, @itcarroll, @danielfromearth, @JessicaS11

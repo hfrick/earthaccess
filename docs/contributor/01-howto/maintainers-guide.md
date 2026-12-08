@@ -1,4 +1,6 @@
-# Maintainers Guide
+---
+title: "Maintainers Guide"
+---
 
 This page offers guidance to project maintainers regarding our setup procedures, release processes, package creation, and other related tasks.
 

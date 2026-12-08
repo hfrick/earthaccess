@@ -1,4 +1,6 @@
-# Search for datasets using keywords
+---
+title: "Search for datasets using keywords"
+---
 
 How do we search for datasets using keywords?  `earthaccess.search_datasets` has a `keyword` parameter that allows us to search for datasets that contain a set of keywords or for datasets that contain a short phrase.
 

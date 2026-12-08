@@ -1,10 +1,14 @@
-# Authenticate with Earthdata Login using environment variables
+---
+title: "Authenticate with Earthdata Login using environment variables"
+---
 
-!!! important
+::: {.callout-tip}
 
-    You will need a NASA Earthdata Login account to download or stream NASA Earthdata.
-    To obtain a NASA Earthdata Login account , please follow the instructions at
-    [NASA EDL](https://urs.earthdata.nasa.gov/)
+You will need a NASA Earthdata Login account to download or stream NASA Earthdata.
+To obtain a NASA Earthdata Login account , please follow the instructions at
+[NASA EDL](https://urs.earthdata.nasa.gov/)
+
+:::
 
 
 You will need to create two environment variables: `EARTHDATA_USERNAME` and `EARTHDATA_PASSWORD`.  Instructions for creating these environment variables can be found [here](https://earthaccess.readthedocs.io/en/stable/user/explanation/authenticate/#login-using-environment-variables).
