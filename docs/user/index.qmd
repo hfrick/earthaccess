@@ -2,6 +2,12 @@
 title: "User guide"
 ---
 
+::: {.callout-tip title="PR preview test"}
+
+This callout only exists on the test branch for the Read the Docs PR preview.
+
+:::
+
 **`earthaccess` enables authentication, search, and access for NASA Earth science data.**
 
 This user guide contains different forms of content for various user needs. Navigate to [Quick Start](./quick-start.md) to get working with `earthaccess` as quickly as possible.
