@@ -123,46 +123,18 @@ docs = [
   "jupyterlab >=3",
   "ipywidgets >=7.7.0",
   "widgetsnbextension >=3.6.0",
-  # Prevent install of 1.6.0 because the module mkdocs.tests
-  # is no longer exported, which causes mkdocs-jupyter to
-  # break with a ModuleNotFoundError.
-  # for notebook integrations and documentation examples
-  "mkdocs >=1.2,!=1.6.0,<2.0",
-  "mkdocs-material >=9.7.1,<10.0",
-  "mkdocs-redirects >=1.2.1",
-  "markdown-callouts >=0.2.0",
-  "markdown-include >=0.6",
-  # >=0.26 adds notebook conversion caching (cache/cache_dir options)
-  "mkdocs-jupyter >=0.26.3",
-  "mkdocs-mermaid2-plugin >=1.2.1",
-  "mkdocs-pandoc >=0.2.0",
-  "mkdocstrings[python] >=0.19.0",
-  "pymdown-extensions >=9.2",
-  # pygments 2.20.0 crashes with pymdown-extensions when rendering
-  # docstring examples (HtmlFormatter receives filename=None and pygments
-  # calls html.escape() on it -> AttributeError). Keep pygments below 2.20
-  # so the docs build works identically across uv and conda environments.
-  "pygments >=2.11.1,<2.20",
+  "great-docs >=0.18.0",
+  "quarto-cli >=1.8",
   "xarray",
   "h5netcdf",
   "matplotlib >=3.3",
   "h5netcdf >=0.11",
   "pyproj >=3.5.0; python_version < '3.12'",
   "pyproj >=3.6.1; python_version >= '3.12'",
-  # The following error occurs when building the docs, so we must explicitly
-  # include lxml-html-clean as a dev dependency until mkdocs-jupyter is updated:
-  #
-  #   ImportError: lxml.html.clean module is now a separate project lxml_html_clean.
-  #   Install lxml[html_clean] or lxml_html_clean directly.
-  #
-  # See https://github.com/danielfrg/mkdocs-jupyter/issues/200
-  # See https://github.com/danielfrg/mkdocs-jupyter/issues/197
-  "lxml-html-clean >=0.1.1",
   "dask>=2024.8.0",
   "earthaccess[virtualizarr]",
   "cftime>=1.6.4",
   "cartopy>=0.24.1",
-  "mkdocs-awesome-nav>=3.3.0",
 ]
 
 

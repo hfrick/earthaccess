@@ -87,4 +87,4 @@ def build_pkg(session: nox.Session) -> None:
 def serve_docs(session: nox.Session) -> None:
     """Build the documentation and serve it."""
     session.install("--editable", ".", "--group", "docs")
-    session.run("mkdocs", "serve", *session.posargs)
+    session.run("great-docs", "build", "--watch", *session.posargs)
