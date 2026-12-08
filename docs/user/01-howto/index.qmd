@@ -1,0 +1,5 @@
+---
+title: "How-to"
+---
+
+Short, goal-oriented instructions for specific tasks.

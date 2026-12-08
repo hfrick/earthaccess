@@ -1,0 +1,5 @@
+---
+title: "Explanation"
+---
+
+Background and context on how earthaccess works and why.

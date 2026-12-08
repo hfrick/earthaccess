@@ -1,0 +1,92 @@
+# Great Docs configuration
+# See https://posit-dev.github.io/great-docs/user-guide/configuration.html
+
+display_name: earthaccess
+parser: google
+dynamic: true
+site_url: https://earthaccess.readthedocs.io/en/latest/
+
+logo: logo.png
+favicon: earth.png
+
+user_guide:
+  dir: user
+  output: user
+
+sections:
+  - title: Contributor guide
+    dir: contributor
+    navbar_after: User Guide
+    dir_titles:
+      howto: How-to
+  - title: Governance
+    dir: governance
+    navbar_after: Contributor guide
+
+reference:
+  - title: Search and access
+    desc: Top-level functions to log in, search, and access data.
+    contents:
+      - login
+      - status
+      - search_datasets
+      - search_data
+      - search_services
+      - download
+      - open
+      - virtualize
+      - get_s3_filesystem
+      - get_fsspec_https_session
+      - get_requests_https_session
+      - get_s3_credentials
+      - get_s3fs_session
+      - get_edl_token
+      - auth_environ
+      - collection_query
+      - granule_query
+  - title: Collections
+    desc: Query CMR at the dataset level and work with the results.
+    contents:
+      - DataCollectionsQuery
+      - CollectionResults
+      - DataCollection
+      - DataServicesQuery
+  - title: Granules
+    desc: Query CMR at the granule level and work with the results.
+    contents:
+      - DataGranulesQuery
+      - GranuleResults
+      - DataGranule
+  - title: Results
+    contents:
+      - Results
+  - title: Store
+    desc: Download and open granules.
+    contents:
+      - Store
+  - title: Auth
+    desc: Authenticate with Earthdata Login.
+    contents:
+      - Auth
+  - title: Environments
+    contents:
+      - PROD
+      - UAT
+
+quarto:
+  website:
+    repo-url: https://github.com/earthaccess-dev/earthaccess
+    repo-actions: [edit, issue]
+    navbar:
+      left:
+        - "{{ contents }}"
+        - text: About
+          menu:
+            - text: Community calendar
+              href: calendar.md
+            - text: External resources
+              href: resources.md
+            - text: About us
+              href: about-us.md
+            - text: Supported by
+              href: supported-by.md
